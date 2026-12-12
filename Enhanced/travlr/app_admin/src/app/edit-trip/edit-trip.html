@@ -1,0 +1,19 @@
+<section class="form-panel">
+  <a routerLink="/" class="text-decoration-none">← Back to trips</a>
+  <h1 class="h2 mt-3 mb-4">Edit trip</h1>
+  <div *ngIf="loading" class="alert alert-info">Loading trip…</div>
+  <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+  <form *ngIf="!loading && !errorMessage" [formGroup]="editForm" (ngSubmit)="onSubmit()" novalidate>
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label" for="code">Trip code</label><input id="code" class="form-control" formControlName="code" [class.is-invalid]="submitted && f['code'].invalid"><div class="invalid-feedback">Trip code is required.</div></div>
+      <div class="col-md-6"><label class="form-label" for="name">Name</label><input id="name" class="form-control" formControlName="name" [class.is-invalid]="submitted && f['name'].invalid"><div class="invalid-feedback">Name is required.</div></div>
+      <div class="col-md-6"><label class="form-label" for="length">Length</label><input id="length" class="form-control" formControlName="length" [class.is-invalid]="submitted && f['length'].invalid"><div class="invalid-feedback">Length is required.</div></div>
+      <div class="col-md-6"><label class="form-label" for="start">Start date</label><input id="start" type="date" class="form-control" formControlName="start" [class.is-invalid]="submitted && f['start'].invalid"><div class="invalid-feedback">Start date is required.</div></div>
+      <div class="col-md-6"><label class="form-label" for="resort">Resort</label><input id="resort" class="form-control" formControlName="resort" [class.is-invalid]="submitted && f['resort'].invalid"><div class="invalid-feedback">Resort is required.</div></div>
+      <div class="col-md-6"><label class="form-label" for="perPerson">Price per person (USD)</label><input id="perPerson" type="number" min="0" step="0.01" class="form-control" formControlName="perPerson" [class.is-invalid]="submitted && f['perPerson'].invalid"><div class="invalid-feedback">Enter a valid price.</div></div>
+      <div class="col-12"><label class="form-label" for="image">Image filename</label><input id="image" class="form-control" formControlName="image" [class.is-invalid]="submitted && f['image'].invalid"><div class="invalid-feedback">Image filename is required.</div></div>
+      <div class="col-12"><label class="form-label" for="description">Description (HTML allowed)</label><textarea id="description" rows="4" class="form-control" formControlName="description" [class.is-invalid]="submitted && f['description'].invalid"></textarea><div class="invalid-feedback">Description is required.</div></div>
+    </div>
+    <div class="d-flex gap-2 mt-4"><button class="btn btn-primary" type="submit">Save changes</button><a class="btn btn-outline-secondary" routerLink="/">Cancel</a></div>
+  </form>
+</section>

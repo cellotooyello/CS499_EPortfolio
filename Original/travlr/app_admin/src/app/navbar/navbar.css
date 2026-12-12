@@ -1,0 +1,46 @@
+.navbar {
+  background: #0b4f71;
+  color: #fff;
+  padding: 0.85rem 1.25rem;
+}
+
+.navbar-inner,
+.navbar-actions {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-inner {
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar-actions {
+  gap: 1rem;
+}
+
+.navbar-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-link.active,
+.navbar-link:hover {
+  color: #bde8f5;
+}
+
+.logout-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}

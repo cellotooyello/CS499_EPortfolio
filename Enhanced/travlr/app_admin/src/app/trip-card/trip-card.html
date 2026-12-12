@@ -1,0 +1,10 @@
+<article class="card h-100 border-0 shadow-sm overflow-hidden">
+  <img class="card-img-top trip-image" [src]="'assets/images/' + trip.image" [alt]="trip.name" />
+  <div class="card-header bg-white fw-semibold fs-5">{{ trip.name }}</div>
+  <div class="card-body d-flex flex-column">
+    <h2 class="h6 text-secondary">{{ trip.resort }}</h2>
+    <p class="text-secondary">{{ trip.length }} · {{ trip.perPerson | currency:'USD':'symbol' }} per person</p>
+    <div class="trip-description mb-3" [innerHTML]="trip.description"></div>
+    <button *ngIf="isLoggedIn()" class="btn btn-outline-primary mt-auto align-self-start" type="button" (click)="editTrip()">Edit trip</button>
+  </div>
+</article>

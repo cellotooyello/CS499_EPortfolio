@@ -1,0 +1,19 @@
+<section class="login-card">
+  <h1>Log in</h1>
+  <p class="intro">Sign in to manage Travlr trips.</p>
+
+  <div *ngIf="formError" class="form-error" role="alert">{{ formError }}</div>
+
+  <form (ngSubmit)="onLoginSubmit()">
+    <label for="name">Name</label>
+    <input id="name" type="text" name="name" autocomplete="name" [(ngModel)]="credentials.name" />
+
+    <label for="email">Email address</label>
+    <input id="email" type="email" name="email" autocomplete="username" [(ngModel)]="credentials.email" />
+
+    <label for="password">Password</label>
+    <input id="password" type="password" name="password" autocomplete="current-password" [(ngModel)]="credentials.password" />
+
+    <button type="submit" [disabled]="submitting">{{ submitting ? 'Signing in…' : 'Sign in' }}</button>
+  </form>
+</section>

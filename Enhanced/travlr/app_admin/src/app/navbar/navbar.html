@@ -1,0 +1,10 @@
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a class="navbar-brand" routerLink="/">Travlr Getaways</a>
+    <div class="navbar-actions">
+      <a class="navbar-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Trips</a>
+      <a class="navbar-link" routerLink="/login" *ngIf="!isLoggedIn()">Log in</a>
+      <button class="navbar-link logout-button" type="button" (click)="onLogout()" *ngIf="isLoggedIn()">Log out</button>
+    </div>
+  </div>
+</nav>

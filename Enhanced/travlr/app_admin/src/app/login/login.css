@@ -1,0 +1,18 @@
+.login-card {
+  max-width: 460px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgb(18 52 77 / 10%);
+}
+
+h1 { margin: 0; color: #12344d; font-size: 1.75rem; }
+.intro { margin: 0.5rem 0 1.5rem; color: #5e6d78; }
+form { display: grid; gap: 0.65rem; }
+label { margin-top: 0.5rem; color: #243b4a; font-weight: 600; }
+input { width: 100%; padding: 0.7rem 0.8rem; border: 1px solid #c9d3da; border-radius: 0.4rem; font: inherit; }
+input:focus { outline: 2px solid #83c9df; border-color: #0b4f71; }
+button { margin-top: 0.9rem; padding: 0.75rem 1rem; border: 0; border-radius: 0.4rem; background: #0b4f71; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: 0.65; cursor: wait; }
+.form-error { margin: 1rem 0; padding: 0.75rem; border-radius: 0.35rem; background: #fff0f0; color: #8c2020; }
